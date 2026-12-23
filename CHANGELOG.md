@@ -2,7 +2,6 @@
 
 ## [0.1.2](https://github.com/ScottGibb/Train-Driver-Firmware/compare/v0.1.1...v0.1.2) (2026-12-22)
 
-
 ### Bug Fixes
 
 * **deps:** bump cortex-m from 0.7.7 to 0.7.8 ([882555b](https://github.com/ScottGibb/Train-Driver-Firmware/commit/882555ba0e50f88b2d778df368eecc1d7da98c2a))
